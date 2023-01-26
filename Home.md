@@ -1,4 +1,4 @@
-
+Be sure not to get chrono-obsessive-personality-disorder COPD.
 
 ![](https://github.com/SteveJustin1963/tec-CLOCK/blob/master/pics/111.png)
 
